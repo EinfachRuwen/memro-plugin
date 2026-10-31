@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "memro",
+  "version": "1.0.0",
+  "description": "Create flashcards from photos, notes or a topic and save them straight to your Memro account.",
+  "author": {
+    "name": "Ruwen Hohnholz",
+    "email": "memro@fcrw.cc",
+    "url": "https://memro.link"
+  },
+  "homepage": "https://memro.link",
+  "repository": "https://github.com/EinfachRuwen/memro-plugin",
+  "license": "MIT",
+  "keywords": [
+    "flashcards",
+    "learning",
+    "vocabulary",
+    "study",
+    "education",
+    "karteikarten"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Memro",
+        "shortDescription": "Flashcards from any material",
+        "longDescription": "Memro turns your study material into flashcards and saves them directly to your Memro account, ready to learn with spaced repetition. Send a photo of a worksheet, paste your notes or vocabulary, or name a topic, and ask for flashcards. The assistant follows Memro's guidelines for good cards (one fact per card, consistent vocabulary direction, short memory hooks) and only asks about the number of cards, language or hints when that is unclear. You can also add more cards to one of your existing sets.\n\nWho it is for: students and anyone learning vocabulary or facts.\n\nWhat it can do: create new flashcard sets, add cards to your own sets, and list the titles of your sets.\n\nLimitations: it cannot delete or edit existing cards, cannot see your learning progress or account details, and only works with your own Memro account. A set holds up to the card limit of your account.",
+        "developerName": "Ruwen Hohnholz",
+        "category": "Education & Research",
+        "capabilities": [
+          "Create flashcard sets",
+          "Add flashcards to a set",
+          "List flashcard sets"
+        ],
+        "websiteURL": "https://memro.link/was-ist-memro",
+        "supportURL": "https://focusonruwen.com/memro-contact/",
+        "privacyPolicyURL": "https://memro.link/datenschutz",
+        "termsOfServiceURL": "https://memro.link/nutzungsbedingungen",
+        "defaultPrompt": [
+          "Save vocabulary flashcards from this photo to Memro.",
+          "Create 20 flashcards about photosynthesis in Memro.",
+          "Add these words to my Memro set \"English Unit 3\"."
+        ],
+        "brandColor": "#f29979",
+        "brandColorDark": "#f29979",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
